@@ -1,3 +1,5 @@
+<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Basic-usage">Next Page</a>
+
 You can implement this library cloning through the <a href="https://github.com/ZorTik/ConfigurationLib/archive/refs/heads/master.zip">direct download</a> or using Gradle/Maven as shown below.<br>
 
 🔗 Quick intro to Gradle: <a href="https://www.tutorialspoint.com/gradle/index.htm">Tutorialspoint</a>
@@ -30,5 +32,3 @@ dependencies {
 	<version>Version</version>
 </dependency>
 ```
-
-<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Basic-usage">Next Page</a>
