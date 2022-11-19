@@ -1,0 +1,32 @@
+You can implement this library cloning through the <a href="https://github.com/ZorTik/ConfigurationLib/archive/refs/heads/master.zip">direct download</a> or using Gradle/Maven as shown below.
+
+### Gradle:
+```
+repositories {
+	maven { url = 'https://jitpack.io' }
+}
+```
+```
+dependencies {
+	implementation 'com.github.ZorTik:ConfigurationLib:Tag'
+}
+```
+
+### Maven:
+```
+<repositories>
+	<repository>
+		<id>jitpack.io</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
+```
+```
+<dependency>
+	<groupId>com.github.ZorTik</groupId>
+		<artifactId>ConfigurationLib</artifactId>
+	<version>Version</version>
+</dependency>
+```
+
+<a href="">Next Page</a>
