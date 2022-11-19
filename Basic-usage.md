@@ -86,7 +86,7 @@ one:
 ### Reading/mapping section values
 ```
 AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnySubObject.class);
-int anyField = subObject.getAnyField();// 8
+int anyField = subObject.getAnyField(); // 8
 ```
 
 <a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
