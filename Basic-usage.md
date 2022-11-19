@@ -67,6 +67,10 @@ public class AnyObject {
         public AnySubObject(int anyField) {
             this.anyField = anyField;
         }
+
+        public int getAnyField() {
+            return anyField;
+        }
     }
 }
 ```
@@ -77,6 +81,12 @@ one:
   name: "Hello World"
   subObject:
     anyField: 8 # Random value
+```
+
+### Reading/mapping section values
+```
+AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnyObject.AnySubObject.class);
+int anyField = subObject.getAnyField();// 8
 ```
 
 <a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
