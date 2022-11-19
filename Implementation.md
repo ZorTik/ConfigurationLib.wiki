@@ -1,6 +1,6 @@
 You can implement this library cloning through the <a href="https://github.com/ZorTik/ConfigurationLib/archive/refs/heads/master.zip">direct download</a> or using Gradle/Maven as shown below.
 
-### Gradle:
+## Gradle
 ```
 repositories {
 	maven { url = 'https://jitpack.io' }
@@ -12,7 +12,7 @@ dependencies {
 }
 ```
 
-### Maven:
+## Maven
 ```
 <repositories>
 	<repository>
