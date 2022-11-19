@@ -40,7 +40,7 @@ config.set("id", id);
 config.getSimple("id").set(id);
 ```
 
-Don't forget to save changes after editing!
+Don't forget to save changes after editing! ⚠️
 ```
 config.save();
 ```
