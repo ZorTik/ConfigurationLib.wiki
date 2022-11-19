@@ -40,6 +40,11 @@ config.set("id", id);
 config.getSimple("id").set(id);
 ```
 
+Don't forget to save changes after editing!
+```
+config.save();
+```
+
 ### Reading & Writing section value
 
 <a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
