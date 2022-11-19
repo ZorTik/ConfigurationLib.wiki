@@ -88,6 +88,16 @@ one:
     anyField: 8 # Random value
 ```
 
+### Writing lists of sections
+You can save into configuration almost anything, even lists of sections.
+```
+List<AnyObject> objects = new ArrayList<>();
+objects.add(object1);
+objects.add(object2);
+
+config.set(objects);
+```
+
 ### Reading/mapping section values
 You can map whole sections to Java objects. Code below is example of one of the ways how to do that.
 ```
