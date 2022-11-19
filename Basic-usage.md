@@ -38,6 +38,7 @@ id += 5;
 
 config.set("id", id);
 config.getSimple("id").set(id);
+config.getSection("anySection").set("anyKey", "anyValue");
 ```
 
 Don't forget to save changes after editing! ⚠️
@@ -45,6 +46,37 @@ Don't forget to save changes after editing! ⚠️
 config.save();
 ```
 
-### Reading & Writing section value
+### Writing section values
+```
+AnyObject object = new AnyObject(1, "Hello World");
+config.set("one", object);
+
+public class AnyObject {
+    private int id;
+    private String name;
+    private AnyObject.AnySubObject subObject = new AnyObject.AnySubObject(new Random().nextInt());
+
+    public AnyObject(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public class AnySubObject {
+        private int anyField;
+
+        public AnySubObject(int anyField) {
+            this.anyField = anyField;
+        }
+    }
+}
+```
+Result:
+```
+one:
+  id: 1
+  name: "Hello World"
+  subObject:
+    anyField: 8 # Random value
+```
 
 <a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
