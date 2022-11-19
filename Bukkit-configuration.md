@@ -11,3 +11,32 @@ ConfigurationLibBukkit.prepareDataFile(file);
 // Creates and loads the whole context
 BukkitFileConfigurationNode config = ConfigurationLibBukkit.of(file);
 ```
+
+## Nodes
+Node is a representation of every entry in the configuration. You can get and set values using them. By default, there are two node types:
+<table>
+  <thead>
+    <th>ID</th>
+    <th>Purpose</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SIMPLE</td>
+      <td>Node for non-section entries. (Mainly primitives)</td>
+    </tr>
+    <tr>
+      <td>SECTION</td>
+      <td>Node for sections. Holds sections & primitives.</td>
+    </tr>
+  </tbody>
+</table>
+
+### Reading & Writing simple values
+```
+int id = config.getSimple("id").getAsInt();
+
+id += 5;
+
+config.set("id", id);
+config.getSimple("id").set(id);
+```
