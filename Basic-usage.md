@@ -93,4 +93,11 @@ AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnySub
 int anyField = subObject.getAnyField(); // 8
 ```
 
+______
+### Bonus
+BukkitSection has some unique features, for example built-in support for ItemStack mapping.
+```
+ItemStack item = config.getSection("item").getAsItem();
+```
+
 <a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
