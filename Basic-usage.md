@@ -41,3 +41,5 @@ config.getSimple("id").set(id);
 ```
 
 ### Reading & Writing section value
+
+<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
