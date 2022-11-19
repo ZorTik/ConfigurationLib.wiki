@@ -4,8 +4,6 @@
 
 ## Custom serialization/deserialization adapters
 ```
-config.registerAdapter(AnyObject.class, new CustomAdapter());
-
 public class CustomAdapter implements NodeSerializer<Test.AnyObject, ConfigurationSection> {
     
     @Override
@@ -14,4 +12,6 @@ public class CustomAdapter implements NodeSerializer<Test.AnyObject, Configurati
     }
     
 }
+
+config.registerAdapter(AnyObject.class, new CustomAdapter());
 ```
