@@ -1,3 +1,5 @@
+<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
+
 This page serves as intro to using this library for Bukkit. If you want to make your own provider, please head up to <a href="">Custom provider</a>.
 
 ## Loading Bukkit configuration file
@@ -99,5 +101,3 @@ BukkitSection has some unique features, for example built-in support for ItemSta
 ```
 ItemStack item = config.getSection("item").getAsItem();
 ```
-
-<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Advanced-usage">Next Page</a>
