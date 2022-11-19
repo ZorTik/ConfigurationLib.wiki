@@ -31,4 +31,4 @@ dependencies {
 </dependency>
 ```
 
-<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Bukkit-configuration">Next Page</a>
+<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Basic-usage">Next Page</a>
