@@ -1,6 +1,6 @@
 This page serves as intro to using this library for Bukkit. If you want to make your own provider, please head up to <a href="">Custom provider</a>.
 
-# Loading Bukkit configuration file
+## Loading Bukkit configuration file
 This code checks whether your file exists and loads the whole configuration to configuration nodes. We wiil talk about nodes below.
 ```
 File file = new File(getDataFolder(), "config.yml");
@@ -10,7 +10,7 @@ ConfigurationLibBukkit.prepareDataFile(file);
 BukkitFileConfigurationNode config = ConfigurationLibBukkit.of(file);
 ```
 
-# Nodes
+## Nodes
 Node is a representation of every entry in the configuration. You can get and set values using them. By default, there are two node types:
 <table>
   <thead>
@@ -29,7 +29,7 @@ Node is a representation of every entry in the configuration. You can get and se
   </tbody>
 </table>
 
-## Reading & Writing simple values
+### Reading & Writing simple values
 ```
 int id = config.getSimple("id").getAsInt();
 
