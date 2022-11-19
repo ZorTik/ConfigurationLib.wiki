@@ -16,16 +16,16 @@ BukkitFileConfigurationNode config = ConfigurationLibBukkit.of(file);
 Node is a representation of every entry in the configuration. You can get and set values using them. By default, there are two node types:
 <table>
   <thead>
-    <th>ID</th>
+    <th>Name</th>
     <th>Purpose</th>
   </thead>
   <tbody>
     <tr>
-      <td>SIMPLE</td>
+      <td>Simple</td>
       <td>Node for non-section entries. (Mainly primitives)</td>
     </tr>
     <tr>
-      <td>SECTION</td>
+      <td>Section</td>
       <td>Node for sections. Holds sections & primitives.</td>
     </tr>
   </tbody>
