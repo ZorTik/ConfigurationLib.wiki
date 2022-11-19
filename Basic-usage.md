@@ -5,10 +5,8 @@ This code checks whether your file exists and loads the whole configuration to c
 ```
 File file = new File(getDataFolder(), "config.yml");
 
-// Prepares file to be used.
 ConfigurationLibBukkit.prepareDataFile(file);
 
-// Creates and loads the whole context
 BukkitFileConfigurationNode config = ConfigurationLibBukkit.of(file);
 ```
 
