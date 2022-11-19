@@ -11,7 +11,7 @@ BukkitFileConfigurationNode config = ConfigurationLibBukkit.of(file);
 ```
 
 ## Nodes
-Node is a representation of every entry in the configuration. You can get and set values using them. By default, there are two node types:
+Node is a representation of every entry in the configuration. By default, there are two node types:
 <table>
   <thead>
     <th>Name</th>
