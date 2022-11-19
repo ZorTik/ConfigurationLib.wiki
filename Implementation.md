@@ -1,4 +1,6 @@
-You can implement this library cloning through the <a href="https://github.com/ZorTik/ConfigurationLib/archive/refs/heads/master.zip">direct download</a> or using Gradle/Maven as shown below.
+You can implement this library cloning through the <a href="https://github.com/ZorTik/ConfigurationLib/archive/refs/heads/master.zip">direct download</a> or using Gradle/Maven as shown below.<br>
+
+🔗 Quick intro to Gradle: <a href="https://www.tutorialspoint.com/gradle/index.htm">Tutorialspoint</a>
 
 ## Gradle
 ```
