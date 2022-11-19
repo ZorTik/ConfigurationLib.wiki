@@ -30,6 +30,7 @@ Node is a representation of every entry in the configuration. You can get and se
 </table>
 
 ### Reading & Writing simple values
+You can read&write simple values directly using one of methods below.
 ```
 int id = config.getSimple("id").getAsInt();
 
@@ -38,3 +39,5 @@ id += 5;
 config.set("id", id);
 config.getSimple("id").set(id);
 ```
+
+### Reading & Writing section value
