@@ -1,0 +1,1 @@
+<a href="https://github.com/ZorTik/ConfigurationLib#implementation">Add the library to your project!</a>
