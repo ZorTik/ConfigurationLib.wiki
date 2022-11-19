@@ -85,7 +85,7 @@ one:
 
 ### Reading/mapping section values
 ```
-AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnyObject.AnySubObject.class);
+AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnySubObject.class);
 int anyField = subObject.getAnyField();// 8
 ```
 
