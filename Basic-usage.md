@@ -47,6 +47,9 @@ config.save();
 ```
 
 ### Writing section values
+If you pass whole java object to the section, all his fields including subobjects are passed to the configuration.
+
+> To mark field as ignored, make him transient.
 ```
 AnyObject object = new AnyObject(1, "Hello World");
 config.set("one", object);
@@ -84,6 +87,7 @@ one:
 ```
 
 ### Reading/mapping section values
+You can map whole sections to Java objects. Code below is example of one of the ways how to do that.
 ```
 AnyObject.AnySubObject subObject = config.getSection("one.subObject").map(AnySubObject.class);
 int anyField = subObject.getAnyField(); // 8
