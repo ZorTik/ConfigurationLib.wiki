@@ -1,3 +1,5 @@
+<a href="https://github.com/ZorTik/ConfigurationLib/wiki/Custom-configuration-provider">Next Page</a>
+
 > This page is under construction! ⚠️
 
 ## Custom field-node name mapping
